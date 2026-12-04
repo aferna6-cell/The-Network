@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-03T21:00:34.410361+00:00",
+  "generated_at": "2026-12-04T10:41:11.941393+00:00",
   "inception_date": "2026-06-24",
   "starting_equity": 500.0,
-  "equity": 654.5972319050459,
+  "equity": 654.6372091915001,
   "cash": 5.777002435854584,
-  "total_return": 0.30919446381009186,
-  "benchmark_equity": 500.14883972667616,
-  "benchmark_return": 0.0002976794533522398,
-  "vs_benchmark": 154.44839217836972,
+  "total_return": 0.3092744183830003,
+  "benchmark_equity": 500.0879507475814,
+  "benchmark_return": 0.00017590149516277798,
+  "vs_benchmark": 154.54925844391875,
   "holdings": [
     {
       "ticker": "AMD",
       "shares": 0.2755,
-      "price": 490.49,
-      "value": 135.12,
+      "price": 490.43,
+      "value": 135.11,
       "cost_basis": 506.41,
-      "unrealized_pct": -0.03143849248417396
+      "unrealized_pct": -0.03155302447565167
     },
     {
       "ticker": "GOOGL",
@@ -28,26 +28,26 @@
     {
       "ticker": "ORCL",
       "shares": 1.0989,
-      "price": 107.68,
-      "value": 118.33,
+      "price": 107.69,
+      "value": 118.34,
       "cost_basis": 125.37,
-      "unrealized_pct": -0.1411272622851234
+      "unrealized_pct": -0.1410475007010118
     },
     {
       "ticker": "UNH",
       "shares": 0.3717,
-      "price": 363.0,
-      "value": 134.93,
+      "price": 362.97,
+      "value": 134.92,
       "cost_basis": 336.08,
-      "unrealized_pct": 0.08011485360628434
+      "unrealized_pct": 0.08001071173530128
     },
     {
       "ticker": "V",
       "shares": 0.3051,
-      "price": 430.14,
-      "value": 131.25,
+      "price": 430.33,
+      "value": 131.31,
       "cost_basis": 409.4,
-      "unrealized_pct": 0.050659501709819255
+      "unrealized_pct": 0.05112359550561796
     }
   ],
   "trades_this_tick": [],
