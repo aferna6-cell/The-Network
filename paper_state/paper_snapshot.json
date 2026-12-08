@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-05T02:56:11.826455+00:00",
+  "generated_at": "2026-12-08T07:08:43.552753+00:00",
   "inception_date": "2026-06-24",
   "starting_equity": 500.0,
-  "equity": 629.7327441248569,
+  "equity": 621.0710601661732,
   "cash": 5.777002435854584,
-  "total_return": 0.2594654882497138,
-  "benchmark_equity": 492.57830999255805,
-  "benchmark_return": -0.014843380014883945,
-  "vs_benchmark": 137.1544341322989,
+  "total_return": 0.2421421203323464,
+  "benchmark_equity": 487.883093160138,
+  "benchmark_return": -0.024233813679723992,
+  "vs_benchmark": 133.1879670060352,
   "holdings": [
     {
       "ticker": "AMD",
       "shares": 0.2755,
-      "price": 451.14,
-      "value": 124.28,
+      "price": 428.69,
+      "value": 118.1,
       "cost_basis": 506.41,
-      "unrealized_pct": -0.10913857525425752
+      "unrealized_pct": -0.15347035471416337
     },
     {
       "ticker": "GOOGL",
       "shares": 0.4428,
-      "price": 285.39,
-      "value": 126.38,
+      "price": 287.75,
+      "value": 127.43,
       "cost_basis": 282.1,
-      "unrealized_pct": 0.011662531017369693
+      "unrealized_pct": 0.0200283587380361
     },
     {
       "ticker": "ORCL",
       "shares": 1.0989,
-      "price": 97.52,
-      "value": 107.17,
+      "price": 94.8,
+      "value": 104.18,
       "cost_basis": 125.37,
-      "unrealized_pct": -0.22216503174261926
+      "unrealized_pct": -0.24386018262100395
     },
     {
       "ticker": "UNH",
       "shares": 0.3717,
-      "price": 362.16,
-      "value": 134.62,
+      "price": 358.6,
+      "value": 133.29,
       "cost_basis": 336.08,
-      "unrealized_pct": 0.0776005712925496
+      "unrealized_pct": 0.06700785527255437
     },
     {
       "ticker": "V",
       "shares": 0.3051,
-      "price": 430.97,
-      "value": 131.51,
+      "price": 433.56,
+      "value": 132.3,
       "cost_basis": 409.4,
-      "unrealized_pct": 0.052686858817782234
+      "unrealized_pct": 0.05901319003419636
     }
   ],
   "trades_this_tick": [],
