@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-08T07:08:43.552753+00:00",
+  "generated_at": "2026-12-09T05:52:54.645315+00:00",
   "inception_date": "2026-06-24",
   "starting_equity": 500.0,
-  "equity": 621.0710601661732,
+  "equity": 621.8896530137685,
   "cash": 5.777002435854584,
-  "total_return": 0.2421421203323464,
-  "benchmark_equity": 487.883093160138,
-  "benchmark_return": -0.024233813679723992,
-  "vs_benchmark": 133.1879670060352,
+  "total_return": 0.24377930602753684,
+  "benchmark_equity": 490.06156552330697,
+  "benchmark_return": -0.01987686895338603,
+  "vs_benchmark": 131.82808749046148,
   "holdings": [
     {
       "ticker": "AMD",
       "shares": 0.2755,
-      "price": 428.69,
-      "value": 118.1,
+      "price": 418.96,
+      "value": 115.42,
       "cost_basis": 506.41,
-      "unrealized_pct": -0.15347035471416337
+      "unrealized_pct": -0.172684083629303
     },
     {
       "ticker": "GOOGL",
       "shares": 0.4428,
-      "price": 287.75,
-      "value": 127.43,
+      "price": 284.55,
+      "value": 126.01,
       "cost_basis": 282.1,
-      "unrealized_pct": 0.0200283587380361
+      "unrealized_pct": 0.008684863523573227
     },
     {
       "ticker": "ORCL",
       "shares": 1.0989,
-      "price": 94.8,
-      "value": 104.18,
+      "price": 97.18,
+      "value": 106.79,
       "cost_basis": 125.37,
-      "unrealized_pct": -0.24386018262100395
+      "unrealized_pct": -0.22487692560241723
     },
     {
       "ticker": "UNH",
       "shares": 0.3717,
-      "price": 358.6,
-      "value": 133.29,
+      "price": 361.58,
+      "value": 134.4,
       "cost_basis": 336.08,
-      "unrealized_pct": 0.06700785527255437
+      "unrealized_pct": 0.0758747917162581
     },
     {
       "ticker": "V",
       "shares": 0.3051,
-      "price": 433.56,
-      "value": 132.3,
+      "price": 437.47,
+      "value": 133.49,
       "cost_basis": 409.4,
-      "unrealized_pct": 0.05901319003419636
+      "unrealized_pct": 0.0685637518319493
     }
   ],
   "trades_this_tick": [],
