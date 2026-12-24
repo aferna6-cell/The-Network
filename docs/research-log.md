@@ -44,3 +44,10 @@ entry is real data, not a forecast. Newest entries at the bottom.
 - **Sold:** NFLX 2.0287@$58.1, META 0.2096@$597.6, JNJ 0.5083@$270.05
 - **Bought:** UNH 0.3717@$336.08, GOOGL 0.4428@$282.1, ORCL 0.0154@$113.68, AMD 0.0077@$453.46, V 0.3051@$409.4
 - **Equity:** $630.40 (+26.08% since inception) · vs SPY $488.66 (+141.74)
+
+## 2026-12-24 — rebalance
+- **Last basket realized:** +4.70% (SPY +1.68%, excess +3.02%)
+- **New basket:** BAC, CRM, CSCO, JNJ, JPM
+- **Sold:** ORCL 1.0989@$117.82, AMD 0.2755@$487.62, UNH 0.3717@$346.31, GOOGL 0.4428@$289.42, V 0.3051@$440.76
+- **Bought:** CSCO 0.9983@$131.09, JNJ 0.5109@$256.17, JPM 0.4235@$308.99, CRM 0.8509@$153.8, BAC 2.791@$46.89
+- **Equity:** $660.05 (+32.01% since inception) · vs SPY $496.88 (+163.17)

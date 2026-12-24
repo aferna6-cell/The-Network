@@ -1,55 +1,116 @@
 {
-  "generated_at": "2026-12-23T01:27:19.829504+00:00",
+  "generated_at": "2026-12-24T01:31:46.014270+00:00",
   "inception_date": "2026-06-24",
   "starting_equity": 500.0,
-  "equity": 656.715399708101,
-  "cash": 5.777002435854584,
-  "total_return": 0.313430799416202,
-  "benchmark_equity": 492.99776740409993,
-  "benchmark_return": -0.014004465191800097,
-  "vs_benchmark": 163.71763230400109,
+  "equity": 660.0541793904792,
+  "cash": 5.693020161787388,
+  "total_return": 0.32010835878095856,
+  "benchmark_equity": 496.8811311819228,
+  "benchmark_return": -0.006237737636154428,
+  "vs_benchmark": 163.17304820855645,
   "holdings": [
     {
-      "ticker": "AMD",
-      "shares": 0.2755,
-      "price": 475.64,
-      "value": 131.03,
-      "cost_basis": 506.41,
-      "unrealized_pct": -0.06075868230246717
+      "ticker": "BAC",
+      "shares": 2.791,
+      "price": 46.89,
+      "value": 130.87,
+      "cost_basis": 46.89,
+      "unrealized_pct": 0.0
     },
     {
-      "ticker": "GOOGL",
-      "shares": 0.4428,
-      "price": 289.92,
-      "value": 128.39,
-      "cost_basis": 282.1,
-      "unrealized_pct": 0.027720666430343766
+      "ticker": "CRM",
+      "shares": 0.8509,
+      "price": 153.8,
+      "value": 130.87,
+      "cost_basis": 153.8,
+      "unrealized_pct": 0.0
     },
+    {
+      "ticker": "CSCO",
+      "shares": 0.9983,
+      "price": 131.09,
+      "value": 130.87,
+      "cost_basis": 131.09,
+      "unrealized_pct": 0.0
+    },
+    {
+      "ticker": "JNJ",
+      "shares": 0.5109,
+      "price": 256.17,
+      "value": 130.87,
+      "cost_basis": 256.17,
+      "unrealized_pct": 0.0
+    },
+    {
+      "ticker": "JPM",
+      "shares": 0.4235,
+      "price": 308.99,
+      "value": 130.87,
+      "cost_basis": 308.99,
+      "unrealized_pct": 0.0
+    }
+  ],
+  "trades_this_tick": [
     {
       "ticker": "ORCL",
+      "action": "SELL",
       "shares": 1.0989,
-      "price": 118.06,
-      "value": 129.74,
-      "cost_basis": 125.37,
-      "unrealized_pct": -0.05833473797717004
+      "price": 117.82
+    },
+    {
+      "ticker": "AMD",
+      "action": "SELL",
+      "shares": 0.2755,
+      "price": 487.62
     },
     {
       "ticker": "UNH",
+      "action": "SELL",
       "shares": 0.3717,
-      "price": 344.11,
-      "value": 127.91,
-      "cost_basis": 336.08,
-      "unrealized_pct": 0.02389312068555105
+      "price": 346.31
+    },
+    {
+      "ticker": "GOOGL",
+      "action": "SELL",
+      "shares": 0.4428,
+      "price": 289.42
     },
     {
       "ticker": "V",
+      "action": "SELL",
       "shares": 0.3051,
-      "price": 438.72,
-      "value": 133.87,
-      "cost_basis": 409.4,
-      "unrealized_pct": 0.07161700048851993
+      "price": 440.76
+    },
+    {
+      "ticker": "CSCO",
+      "action": "BUY",
+      "shares": 0.9983,
+      "price": 131.09
+    },
+    {
+      "ticker": "JNJ",
+      "action": "BUY",
+      "shares": 0.5109,
+      "price": 256.17
+    },
+    {
+      "ticker": "JPM",
+      "action": "BUY",
+      "shares": 0.4235,
+      "price": 308.99
+    },
+    {
+      "ticker": "CRM",
+      "action": "BUY",
+      "shares": 0.8509,
+      "price": 153.8
+    },
+    {
+      "ticker": "BAC",
+      "action": "BUY",
+      "shares": 2.791,
+      "price": 46.89
     }
   ],
-  "trades_this_tick": [],
-  "last_rebalance": "2026-11-24T05:21:11.178018+00:00"
+  "last_rebalance": "2026-12-24T01:31:46.014270+00:00"
 }

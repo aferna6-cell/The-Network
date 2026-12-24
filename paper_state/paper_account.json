@@ -1,30 +1,30 @@
 {
-  "cash": 5.777002435854584,
+  "cash": 5.693020161787388,
   "starting_equity": 500.0,
   "inception_date": "2026-06-24",
   "positions": {
-    "ORCL": {
-      "shares": 1.0989097403159878,
-      "cost_basis": 125.37363834192041
+    "CSCO": {
+      "shares": 0.9983387889674146,
+      "cost_basis": 131.09
     },
-    "AMD": {
-      "shares": 0.2754908024503187,
-      "cost_basis": 506.4087269563369
+    "JNJ": {
+      "shares": 0.5108803991323667,
+      "cost_basis": 256.17
     },
-    "UNH": {
-      "shares": 0.37170929326089475,
-      "cost_basis": 336.08
+    "JPM": {
+      "shares": 0.4235484379615469,
+      "cost_basis": 308.99
     },
-    "GOOGL": {
-      "shares": 0.44283608393875046,
-      "cost_basis": 282.1
+    "CRM": {
+      "shares": 0.8509247844326292,
+      "cost_basis": 153.8
     },
-    "V": {
-      "shares": 0.3051393729338581,
-      "cost_basis": 409.4
+    "BAC": {
+      "shares": 2.791047810742981,
+      "cost_basis": 46.89
     }
   },
-  "last_rebalance": "2026-11-24T05:21:11.178018+00:00",
+  "last_rebalance": "2026-12-24T01:31:46.014270+00:00",
   "benchmark_ticker": "SPY",
   "benchmark_shares": 0.676544212164265
 }
