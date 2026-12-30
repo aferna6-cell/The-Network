@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-29T03:44:30.672166+00:00",
+  "generated_at": "2026-12-30T01:54:21.468610+00:00",
   "inception_date": "2026-06-24",
   "starting_equity": 500.0,
-  "equity": 666.5502826568488,
+  "equity": 669.6501865847197,
   "cash": 5.693020161787388,
-  "total_return": 0.3331005653136976,
-  "benchmark_equity": 499.68202422028287,
-  "benchmark_return": -0.0006359515594343002,
-  "vs_benchmark": 166.86825843656595,
+  "total_return": 0.3393003731694393,
+  "benchmark_equity": 498.11920709018335,
+  "benchmark_return": -0.003761585819633262,
+  "vs_benchmark": 171.53097949453633,
   "holdings": [
     {
       "ticker": "BAC",
       "shares": 2.791,
-      "price": 47.23,
-      "value": 131.82,
+      "price": 47.19,
+      "value": 131.71,
       "cost_basis": 46.89,
-      "unrealized_pct": 0.007251013009170304
+      "unrealized_pct": 0.006397952655150307
     },
     {
       "ticker": "CRM",
       "shares": 0.8509,
-      "price": 156.03,
-      "value": 132.77,
+      "price": 156.29,
+      "value": 132.99,
       "cost_basis": 153.8,
-      "unrealized_pct": 0.014499349804941497
+      "unrealized_pct": 0.01618985695708708
     },
     {
       "ticker": "CSCO",
       "shares": 0.9983,
-      "price": 132.2,
-      "value": 131.98,
+      "price": 134.95,
+      "value": 134.73,
       "cost_basis": 131.09,
-      "unrealized_pct": 0.00846746510031271
+      "unrealized_pct": 0.02944541917766408
     },
     {
       "ticker": "JNJ",
       "shares": 0.5109,
-      "price": 259.13,
-      "value": 132.38,
+      "price": 259.8,
+      "value": 132.73,
       "cost_basis": 256.17,
-      "unrealized_pct": 0.011554826872779644
+      "unrealized_pct": 0.01417027755006428
     },
     {
       "ticker": "JPM",
       "shares": 0.4235,
-      "price": 311.42,
-      "value": 131.9,
+      "price": 311.19,
+      "value": 131.8,
       "cost_basis": 308.99,
-      "unrealized_pct": 0.007864332179035038
+      "unrealized_pct": 0.007119971520113788
     }
   ],
   "trades_this_tick": [],
