@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-31T01:44:44.584703+00:00",
+  "generated_at": "2027-01-01T01:56:07.451839+00:00",
   "inception_date": "2026-06-24",
   "starting_equity": 500.0,
-  "equity": 665.653162427518,
+  "equity": 659.9746174371717,
   "cash": 5.693020161787388,
-  "total_return": 0.3313063248550361,
-  "benchmark_equity": 493.6134226371694,
-  "benchmark_return": -0.012773154725661207,
-  "vs_benchmark": 172.03973979034868,
+  "total_return": 0.31994923487434335,
+  "benchmark_equity": 489.4188485217509,
+  "benchmark_return": -0.021162302956498236,
+  "vs_benchmark": 170.5557689154208,
   "holdings": [
     {
       "ticker": "BAC",
       "shares": 2.791,
-      "price": 46.7,
-      "value": 130.34,
+      "price": 46.49,
+      "value": 129.76,
       "cost_basis": 46.89,
-      "unrealized_pct": -0.00405203668159515
+      "unrealized_pct": -0.00853060354020041
     },
     {
       "ticker": "CRM",
       "shares": 0.8509,
-      "price": 152.95,
-      "value": 130.15,
+      "price": 152.53,
+      "value": 129.79,
       "cost_basis": 153.8,
-      "unrealized_pct": -0.005526657997399376
+      "unrealized_pct": -0.00825747724317305
     },
     {
       "ticker": "CSCO",
       "shares": 0.9983,
-      "price": 137.38,
-      "value": 137.15,
+      "price": 134.31,
+      "value": 134.09,
       "cost_basis": 131.09,
-      "unrealized_pct": 0.04798230223510558
+      "unrealized_pct": 0.02456327713784412
     },
     {
       "ticker": "JNJ",
       "shares": 0.5109,
-      "price": 257.93,
-      "value": 131.77,
+      "price": 257.09,
+      "value": 131.34,
       "cost_basis": 256.17,
-      "unrealized_pct": 0.006870437600031254
+      "unrealized_pct": 0.0035913651091070697
     },
     {
       "ticker": "JPM",
       "shares": 0.4235,
-      "price": 308.22,
-      "value": 130.55,
+      "price": 305.29,
+      "value": 129.31,
       "cost_basis": 308.99,
-      "unrealized_pct": -0.0024919900320398147
+      "unrealized_pct": -0.01197449755655522
     }
   ],
   "trades_this_tick": [],
